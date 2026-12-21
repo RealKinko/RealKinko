@@ -21,6 +21,7 @@
 
 ### `// PROJECTS`
 
+- **[ship-clean](https://github.com/RealKinko/ship-clean)** — zero-dependency CLI that checks a repo before it goes public
 - **[OPTINA](https://github.com/RealKinko/OPTINA)** — React Native / Expo chat app experiment with Firebase
 - **[portfolio-v1](https://github.com/RealKinko/portfolio-v1)** — first portfolio site, plain HTML/CSS/JS
 - **[portfolio-v4](https://github.com/RealKinko/portfolio-v4)** — single-page portfolio experiment
